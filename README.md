@@ -27,9 +27,8 @@ HR forms designed in alignment with Saudi labor law and HR best practices.
 - Mudad (Wage Protection)
 
 ---
+## 📂 Structure
 /recruitment
 /performance
 /employee-relations
 /compliance
-
-## 📂 Structure
